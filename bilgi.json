@@ -1,0 +1,312 @@
+{
+ "sema": 1,
+ "rev": 2,
+ "tarih": "2026-12-29",
+ "surum": {
+  "kod": 5,
+  "ad": "2.1.0",
+  "url": "https://github.com/aygulmm/posta-takvimi-veri/releases/latest",
+  "not": "Renkli takvim temaları, yanıp sönen nöbet günleri, dua ve misyon ana sayfada."
+ },
+ "duyurular": [
+  {
+   "id": "2026-12-29-hosgeldin",
+   "tarih": "2026-12-29",
+   "baslik": "Posta Takvimi 2.1 yayında",
+   "metin": "Duyurular artık burada görünecek."
+  }
+ ],
+ "baskan": "Remzi Albayrak",
+ "misyon": ["Yangın ve benzeri olaylara uluslararası standartların öngördüğü sürede, etkin biçimde müdahale etmek.", "İtfaiyecileri sürekli eğitimle görevin gerektirdiği yeterliğe ulaştırmak.", "Yangın önleme bilincini yaygınlaştırarak can ve mal kaybını azaltmak.", "Hastane öncesi acil sağlık hizmetini uluslararası ölçütlerde sunmak."],
+ "vizyon": ["Dünyada örnek gösterilen, öncü bir itfaiye teşkilatı olmak.", "Sürekli gelişimi kurum politikası hâline getirmek.", "Eğitimli ve deneyimli kadroyu çağdaş araç ve teknolojiyle buluşturmak.", "Afet sonrasında olduğu kadar öncesinde de eğitim ve denetimle görev başında olmak."],
+ "ozel": [],
+ "diniKesinYil": 2027,
+ "dini": {
+  "1447": ["2025-06-26", "2025-07-05", "2025-09-03", "2025-12-21", "2026-01-15", "2026-02-02", "2026-02-19", "2026-03-16", "2026-03-20", "2026-05-27"],
+  "1448": ["2026-06-16", "2026-06-25", "2026-08-24", "2026-12-10", "2027-01-04", "2027-01-22", "2027-02-08", "2027-03-05", "2027-03-09", "2027-05-16"],
+  "1449": ["2027-06-06", "2027-06-15", "2027-08-13", "2027-11-29", "2027-12-24", "2028-01-11", "2028-01-28", "2028-02-22", "2028-02-27", "2028-05-05"],
+  "1450": ["2028-05-25", "2028-06-03", "2028-08-02", "2028-11-17", "2028-12-12", "2028-12-30", "2029-01-16", "2029-02-10", "2029-02-15", "2029-04-24"],
+  "1451": ["2029-05-15", "2029-05-24", "2029-07-23", "2029-11-07", "2029-12-02", "2029-12-20", "2030-01-05", "2030-01-30", "2030-02-04", "2030-04-13"],
+  "1452": ["2030-05-04", "2030-05-13", "2030-07-12", "2030-10-28", "2030-11-22", "2030-12-09", "2030-12-26", "2031-01-20", "2031-01-24", "2031-04-02"]
+ },
+ "tarihce": [
+  ["1714", "Tulumbacılıkla başlayan yol", "Davud adlı Fransız asıllı ustanın yaptığı tulumba, düzenli yangın söndürme teşkilatının başlangıcı sayılır. Kuruluş yılı olarak 1714 kabul edilir."],
+  ["1826", "Ocağın kaldırılması", "Yeniçeri Ocağı’yla birlikte Tulumbacı Ocağı da kaldırıldı; yangınla mücadeleyi zamanla mahalle tulumbacıları üstlendi."],
+  ["1874", "Askerî itfaiye dönemi", "Macar Kont Ödön Széchenyi’nin katkısıyla modern, askerî düzende bir itfaiye kuruldu."],
+  ["1923", "Belediyeye geçiş", "25 Eylül 1923’te itfaiye hizmeti belediyeye devredildi. İtfaiye Haftası bu tarihe dayanır."],
+  ["1987", "Acil yardım hizmeti", "Ambulans ve cankurtarma hizmeti göreve başladı; 26 Temmuz 2006’da itfaiye bünyesine katıldı."],
+  ["2024", "Bir yılda 132.327 olay", "24.948 yangına müdahale edildi, 10.738 kişi kurtarıldı, 18.472 hayvan bulunduğu yerden alındı."],
+  ["2026", "136 istasyon", "102 profesyonel ve 34 gönüllü istasyonla 7 gün 24 saat görev. 312. kuruluş yılı."]
+ ],
+ "iletisim": {
+  "Adalar": ["Adalar", "Maden Mah. Kumsal Sk. No:66 Büyükada", "02163826821"],
+  "Ağva": ["Şile", "Şile Cad. No:14 Ağva", "02167217588"],
+  "Akşemsettin": ["Gaziosmanpaşa", "Mevlana Mah. 880/1 Sk. Akşemsettin", "02124194215"],
+  "Alibeyköy": ["Eyüpsultan", "Çırçır Mah. Atatürk Bulvarı Gündoğdu Sk. No:30", "02126279428"],
+  "Arnavutköy": ["Arnavutköy", "Nenehatun Mah. Hasan Tahsin Cad. No:36", "02125975798"],
+  "Kayışdağı": ["Ataşehir", "Kayışdağı Mah. Rumeli Cad. No:2 (resmî listede “Ataşehir”)", "02163137954"],
+  "Bayrampaşa": ["Bayrampaşa", "Yahya Kemal Cad. No:85-87", "02124934156"],
+  "Beşiktaş": ["Beşiktaş", "Yıldız Mah. Yıldız Parkı içi Orhaniye Kapısı No:43", "02122278119"],
+  "Beykent": ["Büyükçekmece", "Cumhuriyet Mah. Turgut Özal Bulv. No:133", "02128723571"],
+  "Beykoz": ["Beykoz", "Merkez Mah. Mehmet Yavuz Cad. No:124", "02163235414"],
+  "Beylikdüzü": ["Beylikdüzü", "Büyükşehir Mah. Enver Adakan Cad. No:30", "02128722438"],
+  "Beyoğlu": ["Şişli", "Harbiye Mah. Gümüş Sk. No:8", "02122303789"],
+  "Binkılıç": ["Çatalca", "Fatih Mah. Gazi Mustafa Kemal Cad. No:3", "02127793577"],
+  "Bozhane": ["Beykoz", "Bozhane Mah. Kılıçlı Cad. Kiraz Sk. No:1", "02164333860"],
+  "Zeytinburnu": ["Zeytinburnu", "Kazlıçeşme Mah. Zübeyde Hanım Cad. No:4", "02126793508"]
+ },
+ "teskilat": [
+  {
+   "k": "merkez",
+   "n": "Merkez İtfaiye Şube Müdürlüğü",
+   "who": "Bulut Özatik",
+   "d": "İletişim, personel, ihale, eğitim, komuta ve lojistik gibi tüm teşkilata hizmet veren merkez birimleri.",
+   "units": [
+    ["Kurumsal İletişim ve Gelişim Amirliği", "Basın, tanıtım, ziyaret ve kurumsal gelişim çalışmaları."],
+    ["Teknik Büro Amirliği", "Proje, teknik inceleme ve mevzuat işleri."],
+    ["Personel ve Yazı İşleri Amirliği", "Özlük, izin, yazışma ve evrak işleri."],
+    ["İhale İşlemleri Amirliği", "Araç, malzeme ve hizmet alım süreçleri."],
+    ["İtfaiye Komuta Merkezi Amirliği", "İhbarların alınması, ekiplerin sevki ve telsiz koordinasyonu."],
+    ["İtfaiye Eğitim Merkezi Amirliği (İBİTEM)", "Temel ve ileri itfaiyeci eğitimleri, tatbikatlar."],
+    ["Ambar Amirliği", "Malzeme ve koruyucu donanımın depolanması, dağıtımı."],
+    ["Tesisler Yönetim Amirliği", "İstasyon ve hizmet binalarının işletilmesi."],
+    ["Bakım ve Onarım Amirliği", "Araç, pompa ve ekipmanın bakım, onarımı."]
+   ]
+  },
+  {
+   "k": "avrupa",
+   "n": "Avrupa Yakası İtfaiye Şube Müdürlüğü",
+   "who": "Evrim Engin",
+   "d": "Avrupa Yakası’ndaki grup amirlikleri ve istasyonların operasyonel yönetimi. Ağustos 2026’da Başakşehir yerleşkesine taşındı.",
+   "units": [
+    ["Personel ve Yazı İşleri Amirliği", "Yakadaki personelin özlük ve yazışma işleri."],
+    ["İnşaat Emlak Amirliği", "İstasyon yapıları ve taşınmaz işleri."]
+   ],
+   "regions": [
+    [
+     "1. Bölge",
+     [
+      [
+       "Beyoğlu",
+       ["Mecidiyeköy"],
+       []
+      ],
+      [
+       "Beşiktaş",
+       ["Ortaköy", "Seyrantepe"],
+       []
+      ],
+      [
+       "İstinye",
+       ["Hacıosman"],
+       []
+      ],
+      [
+       "Sarıyer",
+       ["Maden"],
+       ["Rumelifeneri"]
+      ],
+      [
+       "Şişli",
+       ["Kemerburgaz", "Kağıthane", "Sadabad"],
+       ["Akpınar"]
+      ]
+     ]
+    ],
+    [
+     "2. Bölge",
+     [
+      [
+       "Bakırköy",
+       ["Florya", "Zeytinburnu"],
+       []
+      ],
+      [
+       "Bayrampaşa",
+       ["Davutpaşa", "Eyüpsultan", "Sağmalcılar"],
+       []
+      ],
+      [
+       "Fatih",
+       ["Balat", "Eminönü", "Kocamustafapaşa", "Yenikapı Şehit Taner Çebi"],
+       []
+      ]
+     ]
+    ],
+    [
+     "3. Bölge",
+     [
+      [
+       "Arnavutköy",
+       ["Habibler", "Hadımköy", "Germe"],
+       ["Karaburun", "Balaban"]
+      ],
+      [
+       "Bağcılar",
+       ["Güngören", "Turgutreis"],
+       []
+      ],
+      [
+       "Gaziosmanpaşa",
+       ["Alibeyköy", "Akşemsettin", "Sultangazi"],
+       []
+      ],
+      [
+       "Kocasinan",
+       ["Sefaköy", "Yenimahalle", "Şirinevler"],
+       []
+      ],
+      [
+       "Başakşehir",
+       ["Resneli", "İkitelli"],
+       []
+      ]
+     ]
+    ],
+    [
+     "4. Bölge",
+     [
+      [
+       "Avcılar",
+       ["Bahçeşehir", "Kıraç", "Esenyurt"],
+       []
+      ],
+      [
+       "Mimarsinan",
+       ["Beykent", "Kumburgaz"],
+       []
+      ],
+      [
+       "Beylikdüzü",
+       ["Yakuplu"],
+       []
+      ],
+      [
+       "Çatalca",
+       ["Binkılıç", "Karacaköy"],
+       ["Kestanelik", "Kabakça", "Gümüşpınar", "Yalıköy", "Örencik", "Dağyenice"]
+      ],
+      [
+       "Silivri",
+       ["Çanta", "Büyükçavuşlu", "Selimpaşa", "Gümüşyaka"],
+       ["Hallaçlı", "Büyükkılıçlı", "Fener", "Çayırdere", "Danamandıra"]
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "k": "anadolu",
+   "n": "Anadolu Yakası İtfaiye Şube Müdürlüğü",
+   "who": "Ersel Aykanat",
+   "d": "Anadolu Yakası ve Adalar’daki grup amirlikleri ile istasyonların operasyonel yönetimi.",
+   "units": [
+    ["Personel ve Yazı İşleri Amirliği", "Yakadaki personelin özlük ve yazışma işleri."],
+    ["Tesisler Yönetim Amirliği", "İstasyon ve hizmet binalarının işletilmesi."]
+   ],
+   "regions": [
+    [
+     "1. Bölge",
+     [
+      [
+       "Adalar",
+       ["Burgazada", "Heybeliada", "Kınalıada"],
+       ["Sedef Adası"]
+      ],
+      [
+       "Pendik",
+       ["Kurtköy"],
+       []
+      ],
+      [
+       "Tuzla",
+       ["Orhanlı", "Tuzla OSB", "Tuzla Sahil"],
+       []
+      ],
+      [
+       "Kartal",
+       ["Yakacık"],
+       []
+      ],
+      [
+       "Maltepe",
+       ["Büyükbakkalköy"],
+       []
+      ]
+     ]
+    ],
+    [
+     "2. Bölge",
+     [
+      [
+       "Sultanbeyli",
+       ["Yenişehir"],
+       []
+      ],
+      [
+       "Ümraniye",
+       ["Dudullu"],
+       []
+      ],
+      [
+       "Yenidoğan",
+       ["Ömerli"],
+       ["Oruçoğlu"]
+      ],
+      [
+       "Şile",
+       ["Ağva", "Şile Karacaköy"],
+       ["Alacalı", "Teke", "Geredeli", "Gökmaslı", "Değirmençayırı", "Osmanköy", "Ovacık", "Kızılca"]
+      ]
+     ]
+    ],
+    [
+     "3. Bölge",
+     [
+      [
+       "Kayışdağı",
+       [],
+       []
+      ],
+      [
+       "Üsküdar",
+       ["Çengelköy", "Zeynepkamil"],
+       []
+      ],
+      [
+       "Beykoz",
+       ["Bozhane"],
+       ["Riva", "Poyrazköy", "Anadolu Kavağı"]
+      ],
+      [
+       "Kadıköy",
+       ["Erenköy", "Ünalan"],
+       []
+      ],
+      [
+       "Çavuşbaşı",
+       ["Kavacık"],
+       []
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "k": "acil",
+   "n": "Acil Yardım ve Cankurtarma Şube Müdürlüğü",
+   "who": "Özkan Kaan Karadağ",
+   "d": "1987’de başlayan ambulans hizmeti; 2006’dan beri itfaiye çatısı altında hastane öncesi acil sağlık ve cankurtarma.",
+   "units": [
+    ["Personel İşleri Şefliği", "Özlük ve vardiya planlaması."],
+    ["Yazı İşleri ve Evrak Kayıt Şefliği", "Yazışma ve kayıt."],
+    ["Muhasebe İşleri Şefliği", "Mali işler."],
+    ["Destek Hizmetleri Şefliği", "Araç ve lojistik desteği."],
+    ["Acil Hizmetler ve Sıhhi İkmal Şefliği", "Tıbbi malzeme ve ambulans ikmali."],
+    ["İlk Yardım Eğitim Merkezi", "Sertifikalı ilk yardım eğitimleri."],
+    ["Sağlık Komuta Merkezi", "Ambulans sevk ve koordinasyonu."],
+    ["Hızır Acil İstasyonları", "İtfaiye istasyonlarıyla birlikte hizmet veren ambulans noktaları."]
+   ]
+  }
+ ]
+}
