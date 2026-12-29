@@ -1,6 +1,6 @@
 {
  "sema": 1,
- "rev": 4,
+ "rev": 5,
  "tarih": "2026-12-29",
  "surum": {
   "kod": 5,
@@ -45,15 +45,88 @@
   "Alibeyköy": ["Eyüpsultan", "Çırçır Mah. Atatürk Bulvarı Gündoğdu Sk. No:30", "02126279428"],
   "Arnavutköy": ["Arnavutköy", "Nenehatun Mah. Hasan Tahsin Cad. No:36", "02125975798"],
   "Kayışdağı": ["Ataşehir", "Kayışdağı Mah. Rumeli Cad. No:2 (resmî listede “Ataşehir”)", "02163137954"],
-  "Bayrampaşa": ["Bayrampaşa", "Yahya Kemal Cad. No:85-87", "02124934156"],
-  "Beşiktaş": ["Beşiktaş", "Yıldız Mah. Yıldız Parkı içi Orhaniye Kapısı No:43", "02122278119"],
+  "Avcılar": ["Avcılar", "Üniversite Mah. Selvi Sk. No:18", "02125916438"],
+  "Bağcılar": ["Bağcılar", "Fevziçakmak Mahallesi Osmangazi Cd. No:185", "02124304686"],
+  "Bahçeşehir": ["Başakşehir", "2.Kısım Pazartürk Cad. No:14", "02126693860"],
+  "Bakırköy": ["Bakırköy", "Koşuyolu Cad. No:45", "02124661734"],
+  "Balat": ["Fatih", "Balat Mah. Ayvansaray Cad. Şair Nedim Parkı İç Yolu No:6", "02126211732"],
+  "Başakşehir": ["Başakşehir", "Başakşehir 5. Etap 2. Kısım Şeyh Şamil Cad. No:10", "02124883485"],
+  "Bayrampaşa": ["Bayrampaşa", "Yahya Kemal Caddesi No:85-87", "02124934156"],
+  "Beşiktaş": ["Beşiktaş", "Yıldız Mah. Yıldız Park İçi Orhaniye Kapısı No:43", "02122278119"],
   "Beykent": ["Büyükçekmece", "Cumhuriyet Mah. Turgut Özal Bulv. No:133", "02128723571"],
   "Beykoz": ["Beykoz", "Merkez Mah. Mehmet Yavuz Cad. No:124", "02163235414"],
   "Beylikdüzü": ["Beylikdüzü", "Büyükşehir Mah. Enver Adakan Cad. No:30", "02128722438"],
   "Beyoğlu": ["Şişli", "Harbiye Mah. Gümüş Sk. No:8", "02122303789"],
   "Binkılıç": ["Çatalca", "Fatih Mah. Gazi Mustafa Kemal Cad. No:3", "02127793577"],
   "Bozhane": ["Beykoz", "Bozhane Mah. Kılıçlı Cad. Kiraz Sk. No:1", "02164333860"],
-  "Zeytinburnu": ["Zeytinburnu", "Kazlıçeşme Mah. Zübeyde Hanım Cad. No:4", "02126793508"]
+  "Burgazada": ["Adalar", "Burgaz Ada Mah. Yeni Yalı Cad. No:1", "02163812802"],
+  "Büyükbakkalköy": ["Maltepe", "Büyükbakkalköy Mah. Samandıra Yolu cad. No:28", "02163117127"],
+  "Büyükçavuşlu": ["Silivri", "Büyükçavuşlu Mah. Büyükçavuşlu Cad. No:2/4", "02127416754"],
+  "Çanta": ["Silivri", "Balaban Mah. Atatürk Bulvar Cad. No:105 Çanta", "02127465816"],
+  "Çatalca": ["Çatalca", "Kaleiçi Mah. Şair N.Halil Onan Blv. Makbul Sk. No:54", "02127896507"],
+  "Çavuşbaşı": ["Beykoz", "Çiftlik Yunus Emre Cad. No:34", "02164792411"],
+  "Çengelköy": ["Üsküdar", "M.Akif Ersoy Mah. Bosna Bulvarı No:115/ 2", "02164223855"],
+  "Davutpaşa": ["Esenler", "Çiftehavuzlar Mah. Yıldız Cad. No:95", "02124829704"],
+  "Dudullu": ["Ümraniye", "Esenkent Mah. Erzincan cad. Des Sanayi Sitesi İçi no:1", "02163140590"],
+  "Eminönü": ["Fatih", "Alemdar Mah. Çatal Çeşme Sk. 48 Eminönü", "02125113209"],
+  "Erenköy": ["Kadıköy", "Göztepe Mah. Tanzimat Sk. No:72 Erenköy", "02163501031"],
+  "Esenyurt": ["Esenyurt", "Örnek Mah. Ahmet Arif Cad. No:34", "02124501577"],
+  "Eyüpsultan": ["Eyüpsultan", "Rami Cuma Mah. Talimhane Cad. No:8 Rami", "02126142022"],
+  "Fatih": ["Fatih", "Zeyrek Mah. İtfaiye Cad. No:9", "02126350110"],
+  "Florya": ["Bakırköy", "Yeşilköy Mah. Yeşilköy Halkalı Cad. No:77 (İBB Florya Sosyal Tesisleri içi)", "02126632254"],
+  "Gaziosmanpaşa": ["Gaziosmanpaşa", "Barbaros Hayrettin Paşa Mah. 1058 Sk. No:40 Küçükköy", "02125373064"],
+  "Germe": ["Arnavutköy", "Baklalı Mah. Karaburun Yolu Cad. No:3 Germe", "02127676517"],
+  "Gümüşyaka": ["Silivri", "Merkez Mah. Sahil Yolu Cad. No:3", "02127212760"],
+  "Güngören": ["Güngören", "Mehmet Nesih Özmen Mah. Eski Londra Asfaltı Cad. No:8", "02126779562"],
+  "Habibler": ["Sultangazi", "Eski Habibler Mah. Çiğdemli Sk No:19", "02125953727"],
+  "Hacıosman": ["Sarıyer", "Büyükdere Cad. Hacıosman Boğaziçi İmar Müdürlüğü İçi", "02122232730"],
+  "Hadımköy": ["Arnavutköy", "Hastane Mah. Ayasofya Cad. No:81", "02127713996"],
+  "Heybeliada": ["Adalar", "Heybeliada Mah. Lozan Zaferi Cad. No:4", "02163518402"],
+  "İkitelli": ["Başakşehir", "Ziya Gökalp Mah. Süleyman Demirel Bulvarı Atatürk San. Sit.Karşısı İkitelli", "02126712743"],
+  "İstinye": ["Sarıyer", "İstinye Cad. No:106 İstinye", "02123230703"],
+  "Kadıköy": ["Kadıköy", "Osmanağa Mah. Söğütlüçeşme Cad. Mahmut Baba Sk. No:4", "02163360872"],
+  "Kağıthane": ["Eyüpsultan", "Merkez Mah. Osmanpaşa Cad. İski İçi No:7 Nurtepe", "02123126555"],
+  "Karacaköy": ["Çatalca", "Karacaköy Mah. Karaca Ahmet Paşa Cad. hisar Sk. No:1", "02127634913"],
+  "Kartal": ["Kartal", "Çavuşoğlu Mah. Namık Kemal Cad. No:7", "02163069273"],
+  "Kavacık": ["Beykoz", "Şehit Topçu Sinan Eroğlu Cad. No:Bila Sayılı", "02163310241"],
+  "Kemerburgaz": ["Eyüpsultan", "Mithatpaşa Mah. Selanik Blv. No:80 Kemerburgaz", "02123600704"],
+  "Kınalıada": ["Adalar", "Kınalıada Mah. Kınalı Fırın Sk. No:16", "02163814111"],
+  "Kıraç": ["Esenyurt", "Akçaburgaz Mah. 3059. Sk. No:6", "02128869107"],
+  "Kocamustafapaşa": ["Fatih", "Seyit Ömer Mah. Emrullah Efendi Sk. No:37", "02126327912"],
+  "Kumburgaz": ["Büyükçekmece", "Kumburgaz Mah. Bağderesi Cad. No:9", "02128854438"],
+  "Kurtköy": ["Pendik", "Kurtköy Mah. Çinili Sk. No:2 Kurtköy", "02163787072"],
+  "Maden": ["Sarıyer", "Zekeriyaköy Mah. Kilyos Cad. No:204", "02123421006"],
+  "Maltepe": ["Maltepe", "Bağlarbaşı Mah. İnönü Cad. Ömür Sk. No:29", "02163055481"],
+  "Mecidiyeköy": ["Şişli", "Fulya Mah. Garaj Sk. No:12 Mecidiyeköy", "02122302254"],
+  "Orhanlı": ["Tuzla", "Orhanlı Mah. Demokrasi Cad. No:2", "02163948337"],
+  "Ortaköy": ["Beşiktaş", "Arnavutköy Mah. Kireçhane Sk. No:34", "02122651334"],
+  "Ömerli": ["Çekmeköy", "Ömerli Mah. Ömerli Cad. No:113", "02164358036"],
+  "Pendik": ["Pendik", "Bahçelievler Mah. Adnan Menderes Bulv. No:45", "02163909668"],
+  "Resneli": ["Başakşehir", "Şahintepe Mah. İstiklal Cad. No57/6", "02126873361"],
+  "Sadabad": ["Kağıthane", "İmrahor Cad. Dolapdere Maçka Tünel Girişi", "02122219699"],
+  "Sağmalcılar": ["Bayrampaşa", "Tümen Sok. No:5", "02126139339"],
+  "Sarıyer": ["Sarıyer", "Büyükdere Mah. Maltızderesi Sk. No:15", "02122182293"],
+  "Sefaköy": ["Küçükçekmece", "İnönü Mah. İstiklal Cad. Bayraktar Sk. No:59 Halkalı", "02124713481"],
+  "Selimpaşa": ["Silivri", "Merkez Mah. 6095 Sk. No:4 Selimpaşa", "02127316607"],
+  "Seyrantepe": ["Kağıthane", "Seyrantepe Mah. İ.Karaosmanoğlu Cad. NO:52", "02122834444"],
+  "Silivri": ["Silivri", "Yeni Mah. General Ali İhsan Türkkan Cad. No:15", "02127278736"],
+  "Sultanbeyli": ["Sultanbeyli", "Battalgazi Mahallesi, Kayaören Sokak, No:8", "02164190598"],
+  "Sultangazi": ["Sultangazi", "Esentepe Mah. 2942 Sk. Tuz Deposu Bitişiği", "02125373089"],
+  "Yenikapı Şehit Taner Çebi": ["Fatih", "Kennedy Cad. No:9 Yenikapı İdo Yanı", "02124028338"],
+  "Şile": ["Şile", "Balibey Mah. Ağlayan Kaya Cad. No:1", "02167102277"],
+  "Şile Karacaköy": ["Şile", "Taşçıağzı Mevkii Şile Ağva Yolu Üzeri Bekarköyü Sk. No:1 Karacaköy", "02167441381"],
+  "Şişli": ["Şişli", "Halil Rıfat Paşa Mah. Taşkızak Cad. No:3", "02122109156"],
+  "Tuzla": ["Tuzla", "Aydıntepe Mah. Batu Sk. No:4", "02164931002"],
+  "Tuzla OSB": ["Tuzla", "Aydınlı Mah. Tem Yanyol Birlik Org. San. Böl Doğu Cad. No:4", "02163814111"],
+  "Tuzla Sahil": ["Tuzla", "Cami Mah. Şehitler Cad. No:15", "02167011831"],
+  "Ümraniye": ["Ümraniye", "Çakmak Mah. Varan Cad. No:2", "02163147027"],
+  "Ünalan": ["Üsküdar", "Ünalan Mah. Libadiye Cad. No:72", "02163159627"],
+  "Üsküdar": ["Üsküdar", "Aziz Mahmut Hudai Mah. Sümbülzade Sk. No:26", "02165530361"],
+  "Yakacık": ["Kartal", "Uğurmumcu Mah. Samandıra Cad. Tem Bağlantı Yolu Çıkışı No:157", "02164752010"],
+  "Yakuplu": ["Beylikdüzü", "Yakuplu Mah. Manolya Cad. Bakırcılar Pirincçiler San. Sit. içi No:7", "02128761296"],
+  "Yenişehir": ["Pendik", "Yenişehir Mah. Dede Paşa Cad. Altınkum No:4", "02164826617"],
+  "Zeynepkamil": ["Üsküdar", "Zeynep Kamil Mah. Burhanettin Üstünel Sk. No:2", "02163108895"],
+  "Zeytinburnu": ["Zeytinburnu", "Kazlı Çeşme Mah. Zübeyde Hanım Cad. No:4", "02126793508"]
  },
  "teskilat": [
   {
@@ -184,12 +257,12 @@
       [
        "Çatalca",
        ["Binkılıç", "Karacaköy"],
-       ["Kestanelik", "Kabakça", "Gümüşpınar", "Yalıköy", "Örencik", "Dağyenice"]
+       ["Kestanelik", "Kabakça", "Gümüşpınar", "Yalıköy", "Örencik", "Dağyenice", "İhsaniye"]
       ],
       [
        "Silivri",
        ["Çanta", "Büyükçavuşlu", "Selimpaşa", "Gümüşyaka"],
-       ["Hallaçlı", "Büyükkılıçlı", "Fener", "Çayırdere", "Danamandıra"]
+       ["Hallaçlı", "Büyükkılıçlı", "Fener", "Çayırdere", "Danamandıra", "Akören", "Sayalar"]
       ]
      ]
     ]
@@ -256,7 +329,7 @@
       [
        "Şile",
        ["Ağva", "Şile Karacaköy"],
-       ["Alacalı", "Teke", "Geredeli", "Gökmaslı", "Değirmençayırı", "Osmanköy", "Ovacık", "Kızılca"]
+       ["Alacalı", "Teke", "Geredeli", "Gökmaslı", "Değirmençayırı", "Osmanköy", "Ovacık", "Kızılca", "Kalemköy", "Yeniköy", "Korucu"]
       ]
      ]
     ],
