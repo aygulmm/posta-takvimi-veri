@@ -1,6 +1,6 @@
 {
  "sema": 1,
- "rev": 8,
+ "rev": 9,
  "tarih": "2026-12-29",
  "surum": {
   "kod": 7,
@@ -142,9 +142,7 @@
   "Yavuz Sultan Selim": ["Sarıyer", "Uskumruköy Mah. Kilyos Cad. Salman Ovası Sk. No:327", "02122029584"],
   "Ataşehir": ["Ataşehir", "Kayışdağı Mah. Rumeli Cad. No:2", "02163137954"]
  },
- "bekleyen": [
-  ["Maden", "avrupa"]
- ],
+ "bekleyen": [],
  "teskilat": [
   {
    "k": "merkez",
@@ -201,7 +199,7 @@
       ],
       [
        "Sarıyer",
-       ["Büyükdere", "Yavuz Sultan Selim"],
+       ["Büyükdere", "Yavuz Sultan Selim", "Maden"],
        ["Rumelifeneri"]
       ],
       [
