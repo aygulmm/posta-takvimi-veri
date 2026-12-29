@@ -1,12 +1,12 @@
 {
  "sema": 1,
- "rev": 10,
+ "rev": 11,
  "tarih": "2026-12-29",
  "surum": {
-  "kod": 7,
-  "ad": "2.2.1",
-  "url": "https://github.com/aygulmm/posta-takvimi-veri/releases/download/v2.2.1/istanbulitfaiyesitakvim-2.2.1.apk",
-  "not": "Güncel teşkilat şeması, bütün istasyonların adres ve telefonu, uygulamadan duyuru yazma."
+  "kod": 8,
+  "ad": "2.3.0",
+  "url": "https://github.com/aygulmm/posta-takvimi-veri/releases/download/v2.3.0/istanbulitfaiyesitakvim-2.3.0.apk",
+  "not": "Devir teslim bölümü yenilendi: araç malzemeleri, kişisel donanım ve karargâh temizliği listeleri, eksik işaretleme ve özet gönderme."
  },
  "duyurular": [
   {
@@ -413,6 +413,88 @@
     ["Hızır Acil Komuta Merkezi", "Ambulans sevk ve koordinasyonu."],
     ["Hızır Acil İstasyonları (37)", "Akşemsettin, Arnavutköy, Ataşehir, Avcılar, Bağcılar, Bahçelievler, Bahçeşehir, Başakşehir, Bayrampaşa, Beylikdüzü, Büyükçekmece, Çatalca, Çavuşbaşı, Çekmeköy, Çengelköy, Eyüpsultan, Florya, Güngören, Habibler, İkitelli, Kartal, Kıraç, Kocamustafapaşa, Kumburgaz, Küçükçekmece, Mahmutbey, Maltepe, Sadabad, Sancaktepe, Selimpaşa, Seyrantepe, Tuzla, Ümraniye, Ünalan, Yakacık, Yenişehir, Zeynepkamil."]
    ]
+  }
+ ],
+ "devir": [
+  {
+   "i": "kisisel",
+   "t": "Kişisel donanım",
+   "g": "p",
+   "ana": 1,
+   "p": "n",
+   "m": ["Baret, vizör ve ense koruması", "Yangın başlığı (maske altı)", "Yangına yaklaşma ceketi ve pantolonu", "Eldiven: yangın ve kurtarma", "Çizme", "Solunum maskesi: temiz, camı sağlam, yüze oturuyor", "Kişisel alarm (hareketsizlik uyarısı) denendi", "El feneri şarjlı", "El telsizi: batarya dolu, kanal doğru, konuşma denendi", "Emniyet kemeri ve karabina"]
+  },
+  {
+   "i": "arazoz",
+   "t": "Arazöz",
+   "g": "a",
+   "ana": 1,
+   "p": "n",
+   "m": ["#Araç ve kabin", "Yakıt, AdBlue, motor yağı ve soğutma suyu", "Lastikler ve bijonlar", "Fren hava basıncı ve gösterge uyarıları", "Farlar, sinyaller, tepe lambaları ve siren", "Araç telsizi ve navigasyon", "Ruhsat, araç defteri, takoz ve reflektör", "Panjur, kapak ve basamaklar kapalı, kilitli", "#Su ve pompa", "Su tankı dolu", "Köpük tankı dolu", "Pompa çalıştırıldı, manometreler çalışıyor", "Hızlı müdahale makarası ve lansı", "Monitör", "#Hortum ve lans", "B ve C hortumlar: adet tam, kuru ve sağlam", "Ayarlı lanslar", "Köpük lansı ve melanjör", "Dağıtıcı (ayırıcı) ve redüksiyonlar", "Rakor anahtarları", "Hidrant anahtarı ve hidrant başlığı", "Emme hortumları ve süzgeç", "#Solunum", "Solunum cihazları: adet tam, tüp basınçları yeterli", "Yedek hava tüpleri dolu", "Yedek maskeler temiz", "#El aletleri ve kurtarma", "Balta, balyoz, kazma, kürek ve kanca", "Halligan ve levye", "Demir makası", "Hidrolik kesici ve ayırıcı denendi", "Motorlu testere ve kesme makinesi: yakıt, bıçak", "Taşınabilir merdivenler", "Halat, karabina ve emniyet kemerleri", "#Elektrikli ve ölçüm cihazları", "Termal kamera şarjlı", "Gaz ölçüm cihazı şarjlı, açılış testi yapıldı", "Jeneratör çalıştırıldı, yakıtı dolu", "Projektör ve uzatma kabloları", "Duman tahliye fanı", "Yalıtkan eldiven ve elektrik ekipmanı", "#Güvenlik ve ilk yardım", "KKT ve CO₂ söndürücüler: basınç ve tarih", "İlk yardım çantası ve battaniye", "Trafik konisi, ikaz bandı ve ikaz lambası", "Emici malzeme ve tehlikeli madde seti"]
+  },
+  {
+   "i": "merdiven",
+   "t": "Merdivenli araç",
+   "g": "a",
+   "ana": 0,
+   "p": "n",
+   "m": ["#Araç ve kabin", "Yakıt, AdBlue, motor yağı ve soğutma suyu", "Lastikler ve bijonlar", "Fren hava basıncı ve gösterge uyarıları", "Farlar, sinyaller, tepe lambaları ve siren", "Araç telsizi", "#Merdiven ve sepet", "Hidrolik yağ seviyesi, kaçak yok", "Denge ayakları ve takozları", "Merdiven açma, kapama ve dönüş denendi", "Sepet, sepet kapısı ve emniyet kancaları", "Acil durdurma ve acil indirme düzeni", "Sepet ve kumanda arasında konuşma", "Sepet monitörü ve su hattı", "Merdiven kilitleri ve park konumu", "#Malzeme", "Emniyet kemerleri ve lanyardlar", "Kurtarma sedyesi ve sepet bağlantısı", "Solunum cihazları: tüp basınçları yeterli", "Hortum, lans ve rakor anahtarları", "Projektör ve aydınlatma", "İkaz bandı ve trafik konisi"]
+  },
+  {
+   "i": "kurtarma",
+   "t": "Kurtarma aracı",
+   "g": "a",
+   "ana": 0,
+   "p": "n",
+   "m": ["#Araç ve kabin", "Yakıt, AdBlue, motor yağı ve soğutma suyu", "Lastikler ve bijonlar", "Farlar, sinyaller, tepe lambaları ve siren", "Araç telsizi", "Vinç ve halatı", "#Kesme ve ayırma", "Hidrolik güç ünitesi: yakıt ve yağ", "Kesici, ayırıcı ve silindir denendi", "Akülü set ve yedek bataryalar dolu", "Spiral, testere ve yedek bıçaklar", "Cam kesme ve kırma aletleri", "Hava yastığı koruma örtüsü", "#Kaldırma ve destekleme", "Kaldırma yastıkları, kumanda ve regülatör", "Takoz ve destek seti", "Kriko, caraskal ve sapanlar", "#Yüksekte ve kuyuda kurtarma", "Halatlar: kesik, aşınma yok", "Kemer, karabina, makara ve iniş aletleri", "Tripod", "Gaz ölçüm cihazı şarjlı, açılış testi yapıldı", "Havalandırma fanı", "#Diğer", "Jeneratör ve projektörler", "Sedye, sırt tahtası ve boyunluklar", "İlk yardım çantası", "Asansör anahtarları", "Hayvan kurtarma malzemesi", "Can yeleği ve can simidi"]
+  },
+  {
+   "i": "tanker",
+   "t": "Su tankeri",
+   "g": "a",
+   "ana": 0,
+   "p": "n",
+   "m": ["Yakıt, AdBlue, motor yağı ve soğutma suyu", "Lastikler ve bijonlar", "Fren hava basıncı ve gösterge uyarıları", "Farlar, sinyaller, tepe lambaları ve siren", "Araç telsizi", "Su tankı dolu, kaçak yok", "Pompa çalıştırıldı, manometre çalışıyor", "Vanalar ve dolum ağızları", "Hortumlar, rakorlar ve rakor anahtarları", "Hidrant anahtarı ve hidrant başlığı", "Emme hortumu ve süzgeç", "Söndürücü, takoz ve reflektör"]
+  },
+  {
+   "i": "ambulans",
+   "t": "Hızır Acil aracı",
+   "g": "a",
+   "ana": 0,
+   "p": "n",
+   "m": ["Yakıt, lastik, tepe lambası ve siren", "Araç telsizi ve navigasyon", "Oksijen tüpleri dolu, yedeği var", "Ana sedye ve emniyet kemerleri", "Sırt tahtası, kombine sedye ve boyunluklar", "Defibrilatör şarjlı, pedleri tarihli", "Monitör, tansiyon ve nabız ölçer", "Aspiratör denendi", "İlaç ve sarf malzemesi: kurumun kendi formuna göre sayıldı", "Kabin temiz ve dezenfekte", "Tıbbi atık kutusu boşaltıldı"]
+  },
+  {
+   "i": "bilgi",
+   "t": "Sözlü devir",
+   "g": "k",
+   "ana": 1,
+   "p": "n",
+   "m": ["Önceki nöbetin olayları anlatıldı", "Eksik ve arızalı malzeme bildirildi", "Serviste veya görevde olan araçlar", "Personel durumu: izin, rapor, takas", "Bölgede kapalı yol ve çalışmalar", "Çalışmayan hidrantlar ve su kesintileri", "Yeniden tutuşma için takip edilen yangın yeri", "Yeni emir, yazı ve planlı eğitimler", "Araç ve kapı anahtarları teslim alındı", "Devir teslim defteri imzalandı"]
+  },
+  {
+   "i": "temizlik",
+   "t": "Karargâh temizliği",
+   "g": "k",
+   "ana": 1,
+   "p": "n",
+   "m": ["#Garaj ve dış alan", "Garaj zemini süpürüldü, yıkandı", "Izgara ve giderler açık", "Araçların dışı ve kabin içi temiz", "Araç çıkış yolu boş, bahçe temiz", "#Yaşam alanı", "Yatakhane havalandırıldı, yataklar düzenli", "Mutfak: tezgâh, ocak ve bulaşık", "Buzdolabı: açık ve tarihi geçmiş yiyecek yok", "Yemekhane ve dinlenme salonu", "Nöbetçi odası ve telsiz masası", "Koridor ve merdivenler", "#Islak alanlar", "Tuvalet ve lavabolar", "Duşlar ve soyunma odası", "Sabun, kâğıt havlu ve tuvalet kâğıdı tamam", "#Atık ve kirli donanım", "Çöpler ve geri dönüşüm boşaltıldı", "Kirli yangın elbiseleri yaşam alanına alınmadı", "Kirli hortum ve maskeler yıkanmaya ayrıldı"]
+  },
+  {
+   "i": "bina",
+   "t": "Bina ve güvenlik",
+   "g": "k",
+   "ana": 1,
+   "p": "n",
+   "m": ["Garaj kapıları açılıyor, elle açma düzeni biliniyor", "Jeneratör: yakıt, akü ve otomatik konum", "Alarm ve anons sistemi denendi", "Sabit telsiz ve telefon çalışıyor", "İnternet, bilgisayar ve yazıcı", "Doğal gaz, ocak ve kombi güvenli", "Binanın kendi söndürücüleri ve kaçış yolu", "İstasyon hidrantı ve su dolum noktası", "Hava dolum kompresörü", "Kameralar ve dış aydınlatma", "Ecza dolabı tam", "Akaryakıt ve yağ deposu kapalı"]
+  },
+  {
+   "i": "haftalik",
+   "t": "Haftalık işler",
+   "g": "k",
+   "ana": 1,
+   "p": "h",
+   "m": ["Araç dolaplarının içi boşaltılıp silindi", "Malzeme sayımı yapıldı", "Halat, kemer ve merdiven ayrıntılı bakıldı", "Jeneratör yük altında çalıştırıldı", "Yedek hortumlar yıkandı, kurutuldu, yer değiştirdi", "Söndürücü, ilk yardım ve ped tarihleri", "Buzdolabı ve dolap içleri temizlendi", "Camlar, perdeler ve havalandırma ızgaraları", "Nevresim ve battaniyeler yıkandı", "Depo düzeni ve eksik malzeme isteği", "Spor salonu temizliği ve aletleri"]
   }
  ]
 }
