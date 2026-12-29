@@ -1,0 +1,129 @@
+name: Kaynakları izle
+on:
+  schedule:
+    - cron: '17 4 * * *'   # her gün 07.17 (Türkiye)
+  workflow_dispatch:
+  push:
+    paths: ['bilgi.json']
+permissions:
+  contents: write
+  issues: write
+jobs:
+  dogrula:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - name: bilgi.json doğru mu
+        run: |
+          cat > /tmp/dogrula.py <<'SON'
+          """bilgi.json yayına uygun mu? Hata varsa ne olduğunu söyler."""
+          import json, re, sys
+          H = []
+          def ok(k, m):
+              if not k: H.append(m)
+          T = re.compile(r'\d{4}-\d\d-\d\d$')
+          def main(yol, eski=None):
+              try:
+                  o = json.load(open(yol, encoding='utf-8'))
+              except Exception as e:
+                  print('Dosya okunamadı. Genelde eksik virgül veya tırnaktandır:', e); return 1
+              ok(o.get('sema') == 1, 'sema 1 olmalı')
+              ok(isinstance(o.get('rev'), int) and o['rev'] > 0, 'rev pozitif tam sayı olmalı')
+              ok(T.match(o.get('tarih', '')), 'tarih YYYY-AA-GG biçiminde olmalı')
+              ids = [d.get('id') for d in o.get('duyurular', [])]
+              ok(len(ids) == len(set(ids)), 'aynı id ile iki duyuru var')
+              for d in o.get('duyurular', []):
+                  ok(d.get('id') and d.get('baslik') and d.get('metin') and T.match(d.get('tarih', '')), f"duyuruda eksik alan: {d.get('id')}")
+              for x in o.get('ozel', []): ok(T.match(x.get('gun', '')) and x.get('baslik'), f'özel günde eksik alan: {x}')
+              for k, v in o.get('iletisim', {}).items(): ok(len(v) == 3 and re.fullmatch(r'[0-9 ]*', v[2]), f'iletişim hatalı: {k}')
+              for y, v in o.get('dini', {}).items(): ok(re.fullmatch(r'\d{4}', y) and len(v) == 10 and all(d == '' or T.match(d) for d in v), f'dinî tarih satırı hatalı: {y}')
+              g = 0
+              for u in o.get('teskilat', []):
+                  ok(re.fullmatch(r'[a-z]{2,12}', u.get('k', '')) and u.get('n') and isinstance(u.get('units'), list), f"teşkilat birimi hatalı: {u.get('n')}")
+                  for r in u.get('regions', []):
+                      for x in r[1]:
+                          g += 1; ok(len(x) == 3 and isinstance(x[1], list) and isinstance(x[2], list), f'grup hatalı: {x[0]}')
+              ok(g > 0, 'teşkilatta grup yok')
+              s = o.get('surum')
+              if s: ok(isinstance(s.get('kod'), int) and s.get('ad') and s.get('url', '').startswith('https://'), 'surum alanı hatalı')
+              if eski:
+                  try:
+                      e = json.load(open(eski, encoding='utf-8'))
+                      ok(o == e or o.get('rev', 0) > e.get('rev', 0), f"bilgi değişmiş ama rev artmamış (şu an {e.get('rev')}). rev değerini 1 artır")
+                  except FileNotFoundError: pass
+              print('\n'.join('HATA: ' + h for h in H) if H else f"Tamam: rev {o['rev']}, {g} grup, {len(ids)} duyuru")
+              return 1 if H else 0
+          if __name__ == '__main__': sys.exit(main(*sys.argv[1:]))
+          SON
+          if [ "$GITHUB_EVENT_NAME" = "push" ] && git show HEAD~1:bilgi.json > /tmp/eski.json 2>/dev/null; then
+            python3 /tmp/dogrula.py bilgi.json /tmp/eski.json
+          else
+            python3 /tmp/dogrula.py bilgi.json
+          fi
+  izle:
+    if: github.event_name != 'push'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Resmî sayfaları kontrol et
+        run: |
+          cat > /tmp/kaynaklar.json <<'SON'
+          {
+           "organizasyon": "https://itfaiye.ibb.gov.tr/tr/organizasyon-semasi.html",
+           "istasyonlar": "https://itfaiye.ibb.gov.tr/tr/istasyonlar.html",
+           "misyon": "https://itfaiye.ibb.gov.tr/en/our-mission.html",
+           "vizyon": "https://itfaiye.ibb.gov.tr/en/our-vision.html"
+          }
+          SON
+          cat > /tmp/izle.py <<'SON'
+          """Kaynak sayfaları günde bir kez okur, metin değişmişse farkı rapor.md dosyasına yazar.
+          bilgi.json'u kendisi değiştirmez; karar senindir."""
+          import datetime, difflib, html, json, pathlib, re, sys, urllib.request
+          K = pathlib.Path.cwd()
+          I = K / 'izleme'; I.mkdir(exist_ok=True)
+          def metin(h):
+              h = re.sub(r'(?is)<(script|style|nav|header|footer|noscript)\b.*?</\1>', ' ', h)
+              h = html.unescape(re.sub(r'(?s)<[^>]+>', '\n', h))
+              return [s for s in (re.sub(r'\s+', ' ', x).strip() for x in h.split('\n')) if s]
+          def main(liste):
+              du = I / 'durum.json'; d = json.loads(du.read_text('utf-8')) if du.exists() else {}
+              bugun = datetime.date.today().isoformat(); r = []
+              for ad, url in json.loads(pathlib.Path(liste).read_text('utf-8')).items():
+                  s = d.setdefault(ad, {'hata': 0})
+                  try:
+                      q = urllib.request.Request(url, headers={'User-Agent': 'posta-takvimi-izleme (gunde 1 istek)'})
+                      yeni = metin(urllib.request.urlopen(q, timeout=40).read().decode('utf-8', 'replace'))
+                      if len(yeni) < 5: raise ValueError('sayfa boş geldi')
+                  except Exception as e:
+                      s['hata'] += 1; print(ad, 'okunamadı:', e)
+                      if s['hata'] in (7, 30): r.append(f'## {ad} {s["hata"]} gündür okunamıyor\n{url}\n\nSayfayı elle kontrol et.\n')
+                      continue
+                  s['hata'] = 0; s['son'] = bugun; f = I / f'{ad}.txt'
+                  if f.exists():
+                      fark = [x for x in difflib.unified_diff(f.read_text('utf-8').splitlines(), yeni, lineterm='', n=0) if x[:1] in '+-' and x[:3] not in ('+++', '---')]
+                      if fark: r.append(f'## {ad} değişti\n{url}\n\n```diff\n' + '\n'.join(fark[:200]) + '\n```\n')
+                      print(ad, 'değişti' if fark else 'aynı')
+                  else: print(ad, 'ilk kez kaydedildi')
+                  f.write_text('\n'.join(yeni) + '\n', 'utf-8')
+              d['_kontrol'] = bugun; du.write_text(json.dumps(d, ensure_ascii=False, indent=1) + '\n', 'utf-8')
+              p = K / 'rapor.md'; p.unlink(missing_ok=True)
+              if r: p.write_text('\n'.join(r) + '\nDeğişiklik doğruysa `bilgi.json` dosyasını düzenle ve `rev` değerini 1 artır.\n', 'utf-8')
+          main('/tmp/kaynaklar.json')
+          SON
+          python3 /tmp/izle.py
+      - name: Değişiklik varsa haber ver
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ -f rapor.md ]; then
+            gh issue create --title "Kaynakta değişiklik: $(date +%d.%m.%Y)" --body-file rapor.md --assignee "$GITHUB_REPOSITORY_OWNER"
+            rm rapor.md
+          fi
+      - name: Son durumu kaydet
+        run: |
+          git config user.name "izleme"
+          git config user.email "izleme@users.noreply.github.com"
+          git add izleme
+          git diff --cached --quiet || (git commit -m "Kaynak kontrolü" && git push)
