@@ -1,6 +1,6 @@
 {
  "sema": 1,
- "rev": 3,
+ "rev": 4,
  "tarih": "2026-12-29",
  "surum": {
   "kod": 5,
@@ -11,7 +11,7 @@
  "duyurular": [
   {
    "id": "2026-12-29-hosgeldin",
-   "tarih": "2026-12-29",
+   "tarih": "2027-01-05",
    "baslik": "Posta Takvimi 2.1 yayında",
    "metin": "merhaba"
   }
