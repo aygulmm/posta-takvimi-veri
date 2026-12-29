@@ -1,12 +1,12 @@
 {
  "sema": 1,
- "rev": 5,
+ "rev": 8,
  "tarih": "2026-12-29",
  "surum": {
-  "kod": 5,
-  "ad": "2.1.0",
-  "url": "https://github.com/aygulmm/posta-takvimi-veri/releases/latest",
-  "not": "Renkli takvim temaları, yanıp sönen nöbet günleri, dua ve misyon ana sayfada."
+  "kod": 7,
+  "ad": "2.2.1",
+  "url": "https://github.com/aygulmm/posta-takvimi-veri/releases/download/v2.2.1/istanbulitfaiyesitakvim-2.2.1.apk",
+  "not": "Güncel teşkilat şeması, bütün istasyonların adres ve telefonu, uygulamadan duyuru yazma."
  },
  "duyurular": [
   {
@@ -44,7 +44,6 @@
   "Akşemsettin": ["Gaziosmanpaşa", "Mevlana Mah. 880/1 Sk. Akşemsettin", "02124194215"],
   "Alibeyköy": ["Eyüpsultan", "Çırçır Mah. Atatürk Bulvarı Gündoğdu Sk. No:30", "02126279428"],
   "Arnavutköy": ["Arnavutköy", "Nenehatun Mah. Hasan Tahsin Cad. No:36", "02125975798"],
-  "Kayışdağı": ["Ataşehir", "Kayışdağı Mah. Rumeli Cad. No:2 (resmî listede “Ataşehir”)", "02163137954"],
   "Avcılar": ["Avcılar", "Üniversite Mah. Selvi Sk. No:18", "02125916438"],
   "Bağcılar": ["Bağcılar", "Fevziçakmak Mahallesi Osmangazi Cd. No:185", "02124304686"],
   "Bahçeşehir": ["Başakşehir", "2.Kısım Pazartürk Cad. No:14", "02126693860"],
@@ -126,8 +125,26 @@
   "Yakuplu": ["Beylikdüzü", "Yakuplu Mah. Manolya Cad. Bakırcılar Pirincçiler San. Sit. içi No:7", "02128761296"],
   "Yenişehir": ["Pendik", "Yenişehir Mah. Dede Paşa Cad. Altınkum No:4", "02164826617"],
   "Zeynepkamil": ["Üsküdar", "Zeynep Kamil Mah. Burhanettin Üstünel Sk. No:2", "02163108895"],
-  "Zeytinburnu": ["Zeytinburnu", "Kazlı Çeşme Mah. Zübeyde Hanım Cad. No:4", "02126793508"]
+  "Zeytinburnu": ["Zeytinburnu", "Kazlı Çeşme Mah. Zübeyde Hanım Cad. No:4", "02126793508"],
+  "Bahçelievler": ["Bahçelievler", "Zafer Mah. Atatürk Cd No:38", "02125512811"],
+  "Büyükçekmece": ["Büyükçekmece", "Ekinoba Mah. E5 Yanyol Eski Londra Asfaltı Cd. No:1", "02128810035"],
+  "Çekmeköy": ["Çekmeköy", "Mehmet Akif Mah. Muteber Sok. No:2", "02167666373"],
+  "Değirmenköy": ["Silivri", "Fevzi Paşa Mah. Gökçek Sk. No:3", "02127353175"],
+  "Esenler": ["Esenler", "Oruç Reis Mah. İpek Yolu Cad. Tekstilkent Yanı", "02124385492"],
+  "Finans Merkezi": ["Ümraniye", "Finanskent Mah. Finans Cad. No:17 Ümraniye", "02165156836"],
+  "K9 Köpekli Arama Kurtarma Eğitim Merkezi": ["Başakşehir", "Şahintepe Mah. İstiklal Cad. No:57/6", "02124028224"],
+  "Kuzey Marmara": ["Çatalca", "Elbasan Mevkii O-6 Yanı", "02127896507"],
+  "Küçükçekmece": ["Küçükçekmece", "Cennet Mah. 2. Yavuz Selim Cad. No:99", "02125995560"],
+  "Mahmutbey": ["Bağcılar", "Göztepe Mah. Bosna Cad. No:6", "02124304686"],
+  "Mehmet Akif": ["Sultanbeyli", "Mehmetakif Mah. Atatürk Cad. Mustazaf Sk. No:26", "02164190597"],
+  "Sancaktepe": ["Sancaktepe", "Yunus Emre Mah. Barbaros Blv. No:6", "02164845852"],
+  "Siyavuşpaşa": ["Bahçelievler", "Şirinevler Mah. Saray Cad No:38", "02126421677"],
+  "Yavuz Sultan Selim": ["Sarıyer", "Uskumruköy Mah. Kilyos Cad. Salman Ovası Sk. No:327", "02122029584"],
+  "Ataşehir": ["Ataşehir", "Kayışdağı Mah. Rumeli Cad. No:2", "02163137954"]
  },
+ "bekleyen": [
+  ["Maden", "avrupa"]
+ ],
  "teskilat": [
   {
    "k": "merkez",
@@ -140,10 +157,13 @@
     ["Personel ve Yazı İşleri Amirliği", "Özlük, izin, yazışma ve evrak işleri."],
     ["İhale İşlemleri Amirliği", "Araç, malzeme ve hizmet alım süreçleri."],
     ["İtfaiye Komuta Merkezi Amirliği", "İhbarların alınması, ekiplerin sevki ve telsiz koordinasyonu."],
-    ["İtfaiye Eğitim Merkezi Amirliği (İBİTEM)", "Temel ve ileri itfaiyeci eğitimleri, tatbikatlar."],
+    ["İtfaiye Eğitim Merkezi Amirliği (İBİTEM)", "Temel ve ileri itfaiyeci eğitimleri, tatbikatlar. Resneli ve Büyükbakkalköy eğitim merkezleri buraya bağlıdır."],
     ["Ambar Amirliği", "Malzeme ve koruyucu donanımın depolanması, dağıtımı."],
     ["Tesisler Yönetim Amirliği", "İstasyon ve hizmet binalarının işletilmesi."],
-    ["Bakım ve Onarım Amirliği", "Araç, pompa ve ekipmanın bakım, onarımı."]
+    ["Bakım ve Onarım Amirliği", "Araç, pompa ve ekipmanın bakım, onarımı."],
+    ["Avrupa Yakası Yangın Önlem Amirliği", "Yangın önlem ve denetim hizmetleri."],
+    ["Anadolu Yakası Yangın Önlem Amirliği", "Yangın önlem ve denetim hizmetleri."],
+    ["Trakya Yangın Önlem Amirliği", "Yangın önlem ve denetim hizmetleri."]
    ]
   },
   {
@@ -153,7 +173,7 @@
    "d": "Avrupa Yakası’ndaki grup amirlikleri ve istasyonların operasyonel yönetimi. Ağustos 2026’da Başakşehir yerleşkesine taşındı.",
    "units": [
     ["Personel ve Yazı İşleri Amirliği", "Yakadaki personelin özlük ve yazışma işleri."],
-    ["İnşaat Emlak Amirliği", "İstasyon yapıları ve taşınmaz işleri."]
+    ["Tesisler Yönetim Amirliği", "İstasyon ve hizmet binalarının işletilmesi."]
    ],
    "regions": [
     [
@@ -175,13 +195,18 @@
        []
       ],
       [
+       "Şişli",
+       ["Kağıthane", "Sadabad"],
+       []
+      ],
+      [
        "Sarıyer",
-       ["Maden"],
+       ["Büyükdere", "Yavuz Sultan Selim"],
        ["Rumelifeneri"]
       ],
       [
-       "Şişli",
-       ["Kemerburgaz", "Kağıthane", "Sadabad"],
+       "Kemerburgaz",
+       [],
        ["Akpınar"]
       ]
      ]
@@ -191,7 +216,7 @@
      [
       [
        "Bakırköy",
-       ["Florya", "Zeytinburnu"],
+       ["Florya", "Zeytinburnu", "Güngören"],
        []
       ],
       [
@@ -201,7 +226,12 @@
       ],
       [
        "Fatih",
-       ["Balat", "Eminönü", "Kocamustafapaşa", "Yenikapı Şehit Taner Çebi"],
+       ["Balat", "Eminönü", "Kocamustafapaşa"],
+       []
+      ],
+      [
+       "Yenikapı Şehit Taner Çebi",
+       [],
        []
       ]
      ]
@@ -211,27 +241,27 @@
      [
       [
        "Arnavutköy",
-       ["Habibler", "Hadımköy", "Germe"],
+       ["Hadımköy", "Germe"],
        ["Karaburun", "Balaban"]
       ],
       [
-       "Bağcılar",
-       ["Güngören", "Turgutreis"],
-       []
-      ],
-      [
-       "Gaziosmanpaşa",
-       ["Alibeyköy", "Akşemsettin", "Sultangazi"],
-       []
-      ],
-      [
-       "Kocasinan",
-       ["Sefaköy", "Yenimahalle", "Şirinevler"],
+       "Bahçelievler",
+       ["Sefaköy", "Küçükçekmece", "Siyavuşpaşa"],
        []
       ],
       [
        "Başakşehir",
-       ["Resneli", "İkitelli"],
+       ["Resneli", "İkitelli", "K9 Köpekli Arama Kurtarma Eğitim Merkezi"],
+       []
+      ],
+      [
+       "Sultangazi",
+       ["Gaziosmanpaşa", "Habibler", "Alibeyköy", "Akşemsettin"],
+       []
+      ],
+      [
+       "Mahmutbey",
+       ["Bağcılar", "Esenler"],
        []
       ]
      ]
@@ -241,28 +271,33 @@
      [
       [
        "Avcılar",
-       ["Bahçeşehir", "Kıraç", "Esenyurt"],
-       []
-      ],
-      [
-       "Mimarsinan",
-       ["Beykent", "Kumburgaz"],
-       []
-      ],
-      [
-       "Beylikdüzü",
        ["Yakuplu"],
        []
       ],
       [
+       "Büyükçekmece",
+       ["Selimpaşa", "Kumburgaz"],
+       []
+      ],
+      [
+       "Beylikdüzü",
+       ["Beykent"],
+       []
+      ],
+      [
        "Çatalca",
-       ["Binkılıç", "Karacaköy"],
-       ["Kestanelik", "Kabakça", "Gümüşpınar", "Yalıköy", "Örencik", "Dağyenice", "İhsaniye"]
+       ["Binkılıç", "Karacaköy", "Kuzey Marmara"],
+       ["Dağyenice", "Gümüşpınar", "Örencik", "Yalıköy", "Kestanelik", "Kabakça", "Danamandıra", "İhsaniye"]
+      ],
+      [
+       "Esenyurt",
+       ["Bahçeşehir", "Kıraç"],
+       []
       ],
       [
        "Silivri",
-       ["Çanta", "Büyükçavuşlu", "Selimpaşa", "Gümüşyaka"],
-       ["Hallaçlı", "Büyükkılıçlı", "Fener", "Çayırdere", "Danamandıra", "Akören", "Sayalar"]
+       ["Çanta", "Büyükçavuşlu", "Gümüşyaka", "Değirmenköy"],
+       ["Büyükkılıçlı", "Çayırdere", "Fener", "Hallaçlı", "Sayalar", "Akören"]
       ]
      ]
     ]
@@ -274,12 +309,68 @@
    "who": "Ersel Aykanat",
    "d": "Anadolu Yakası ve Adalar’daki grup amirlikleri ile istasyonların operasyonel yönetimi.",
    "units": [
-    ["Personel ve Yazı İşleri Amirliği", "Yakadaki personelin özlük ve yazışma işleri."],
-    ["Tesisler Yönetim Amirliği", "İstasyon ve hizmet binalarının işletilmesi."]
+    ["İdari İşler Şefliği", "Personel, yazışma ve idari işler."],
+    ["Yapım Bakım Şefliği", "İstasyon ve binaların yapım, bakım işleri."],
+    ["Garaj İşletme Şefliği", "Araç ve garaj işleri."]
    ],
    "regions": [
     [
      "1. Bölge",
+     [
+      [
+       "Ataşehir",
+       ["Finans Merkezi"],
+       []
+      ],
+      [
+       "Üsküdar",
+       ["Çengelköy", "Zeynepkamil"],
+       []
+      ],
+      [
+       "Beykoz",
+       ["Bozhane", "Kavacık"],
+       ["Poyrazköy", "Riva", "Anadolu Kavağı"]
+      ],
+      [
+       "Kadıköy",
+       ["Erenköy", "Ünalan"],
+       []
+      ]
+     ]
+    ],
+    [
+     "2. Bölge",
+     [
+      [
+       "Ümraniye",
+       ["Dudullu"],
+       []
+      ],
+      [
+       "Sancaktepe",
+       ["Ömerli"],
+       ["Oruçoğlu"]
+      ],
+      [
+       "Şile",
+       ["Ağva", "Şile Karacaköy"],
+       ["Alacalı", "Değirmençayırı", "Geredeli", "Gökmaslı", "Teke", "Osmanköy", "Kalemköy", "Ovacık", "Kızılca", "Yeniköy", "Korucu"]
+      ],
+      [
+       "Sultanbeyli",
+       ["Yenişehir", "Mehmet Akif"],
+       []
+      ],
+      [
+       "Çekmeköy",
+       ["Çavuşbaşı"],
+       []
+      ]
+     ]
+    ],
+    [
+     "3. Bölge",
      [
       [
        "Adalar",
@@ -307,61 +398,6 @@
        []
       ]
      ]
-    ],
-    [
-     "2. Bölge",
-     [
-      [
-       "Sultanbeyli",
-       ["Yenişehir"],
-       []
-      ],
-      [
-       "Ümraniye",
-       ["Dudullu"],
-       []
-      ],
-      [
-       "Yenidoğan",
-       ["Ömerli"],
-       ["Oruçoğlu"]
-      ],
-      [
-       "Şile",
-       ["Ağva", "Şile Karacaköy"],
-       ["Alacalı", "Teke", "Geredeli", "Gökmaslı", "Değirmençayırı", "Osmanköy", "Ovacık", "Kızılca", "Kalemköy", "Yeniköy", "Korucu"]
-      ]
-     ]
-    ],
-    [
-     "3. Bölge",
-     [
-      [
-       "Kayışdağı",
-       [],
-       []
-      ],
-      [
-       "Üsküdar",
-       ["Çengelköy", "Zeynepkamil"],
-       []
-      ],
-      [
-       "Beykoz",
-       ["Bozhane"],
-       ["Riva", "Poyrazköy", "Anadolu Kavağı"]
-      ],
-      [
-       "Kadıköy",
-       ["Erenköy", "Ünalan"],
-       []
-      ],
-      [
-       "Çavuşbaşı",
-       ["Kavacık"],
-       []
-      ]
-     ]
     ]
    ]
   },
@@ -371,14 +407,13 @@
    "who": "Özkan Kaan Karadağ",
    "d": "1987’de başlayan ambulans hizmeti; 2006’dan beri itfaiye çatısı altında hastane öncesi acil sağlık ve cankurtarma.",
    "units": [
-    ["Personel İşleri Şefliği", "Özlük ve vardiya planlaması."],
-    ["Yazı İşleri ve Evrak Kayıt Şefliği", "Yazışma ve kayıt."],
-    ["Muhasebe İşleri Şefliği", "Mali işler."],
-    ["Destek Hizmetleri Şefliği", "Araç ve lojistik desteği."],
-    ["Acil Hizmetler ve Sıhhi İkmal Şefliği", "Tıbbi malzeme ve ambulans ikmali."],
-    ["İlk Yardım Eğitim Merkezi", "Sertifikalı ilk yardım eğitimleri."],
-    ["Sağlık Komuta Merkezi", "Ambulans sevk ve koordinasyonu."],
-    ["Hızır Acil İstasyonları", "İtfaiye istasyonlarıyla birlikte hizmet veren ambulans noktaları."]
+    ["İdari İşler Şefliği", "Personel, yazışma ve idari işler."],
+    ["Garaj İşletme Şefliği", "Ambulans ve araç işleri."],
+    ["İlkyardım Eğitim Merkezi Şefliği", "Sertifikalı ilk yardım eğitimleri."],
+    ["Acil Sağlık Hizmetleri Şefliği", "Hızır Acil istasyonlarının yürütülmesi."],
+    ["Sıhhi İkmal Şefliği", "Tıbbi malzeme ve ambulans ikmali."],
+    ["Hızır Acil Komuta Merkezi", "Ambulans sevk ve koordinasyonu."],
+    ["Hızır Acil İstasyonları (37)", "Akşemsettin, Arnavutköy, Ataşehir, Avcılar, Bağcılar, Bahçelievler, Bahçeşehir, Başakşehir, Bayrampaşa, Beylikdüzü, Büyükçekmece, Çatalca, Çavuşbaşı, Çekmeköy, Çengelköy, Eyüpsultan, Florya, Güngören, Habibler, İkitelli, Kartal, Kıraç, Kocamustafapaşa, Kumburgaz, Küçükçekmece, Mahmutbey, Maltepe, Sadabad, Sancaktepe, Selimpaşa, Seyrantepe, Tuzla, Ümraniye, Ünalan, Yakacık, Yenişehir, Zeynepkamil."]
    ]
   }
  ]
