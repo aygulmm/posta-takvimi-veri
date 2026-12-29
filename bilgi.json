@@ -1,6 +1,6 @@
 {
  "sema": 1,
- "rev": 9,
+ "rev": 10,
  "tarih": "2026-12-29",
  "surum": {
   "kod": 7,
@@ -94,7 +94,6 @@
   "Kocamustafapaşa": ["Fatih", "Seyit Ömer Mah. Emrullah Efendi Sk. No:37", "02126327912"],
   "Kumburgaz": ["Büyükçekmece", "Kumburgaz Mah. Bağderesi Cad. No:9", "02128854438"],
   "Kurtköy": ["Pendik", "Kurtköy Mah. Çinili Sk. No:2 Kurtköy", "02163787072"],
-  "Maden": ["Sarıyer", "Zekeriyaköy Mah. Kilyos Cad. No:204", "02123421006"],
   "Maltepe": ["Maltepe", "Bağlarbaşı Mah. İnönü Cad. Ömür Sk. No:29", "02163055481"],
   "Mecidiyeköy": ["Şişli", "Fulya Mah. Garaj Sk. No:12 Mecidiyeköy", "02122302254"],
   "Orhanlı": ["Tuzla", "Orhanlı Mah. Demokrasi Cad. No:2", "02163948337"],
@@ -104,7 +103,7 @@
   "Resneli": ["Başakşehir", "Şahintepe Mah. İstiklal Cad. No57/6", "02126873361"],
   "Sadabad": ["Kağıthane", "İmrahor Cad. Dolapdere Maçka Tünel Girişi", "02122219699"],
   "Sağmalcılar": ["Bayrampaşa", "Tümen Sok. No:5", "02126139339"],
-  "Sarıyer": ["Sarıyer", "Büyükdere Mah. Maltızderesi Sk. No:15", "02122182293"],
+  "Sarıyer": ["Sarıyer", "Zekeriyaköy Mah. Kilyos Cad. No:204", "02123421006"],
   "Sefaköy": ["Küçükçekmece", "İnönü Mah. İstiklal Cad. Bayraktar Sk. No:59 Halkalı", "02124713481"],
   "Selimpaşa": ["Silivri", "Merkez Mah. 6095 Sk. No:4 Selimpaşa", "02127316607"],
   "Seyrantepe": ["Kağıthane", "Seyrantepe Mah. İ.Karaosmanoğlu Cad. NO:52", "02122834444"],
@@ -140,7 +139,8 @@
   "Sancaktepe": ["Sancaktepe", "Yunus Emre Mah. Barbaros Blv. No:6", "02164845852"],
   "Siyavuşpaşa": ["Bahçelievler", "Şirinevler Mah. Saray Cad No:38", "02126421677"],
   "Yavuz Sultan Selim": ["Sarıyer", "Uskumruköy Mah. Kilyos Cad. Salman Ovası Sk. No:327", "02122029584"],
-  "Ataşehir": ["Ataşehir", "Kayışdağı Mah. Rumeli Cad. No:2", "02163137954"]
+  "Ataşehir": ["Ataşehir", "Kayışdağı Mah. Rumeli Cad. No:2", "02163137954"],
+  "Büyükdere": ["Sarıyer", "Büyükdere Mah. Maltızderesi Sk. No:15", "02122182293"]
  },
  "bekleyen": [],
  "teskilat": [
@@ -199,7 +199,7 @@
       ],
       [
        "Sarıyer",
-       ["Büyükdere", "Yavuz Sultan Selim", "Maden"],
+       ["Büyükdere", "Yavuz Sultan Selim"],
        ["Rumelifeneri"]
       ],
       [
