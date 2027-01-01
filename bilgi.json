@@ -1,12 +1,12 @@
 {
  "sema": 1,
- "rev": 11,
- "tarih": "2026-12-29",
+ "rev": 13,
+ "tarih": "2027-01-01",
  "surum": {
-  "kod": 8,
-  "ad": "2.3.0",
-  "url": "https://github.com/aygulmm/posta-takvimi-veri/releases/download/v2.3.0/istanbulitfaiyesitakvim-2.3.0.apk",
-  "not": "Devir teslim bölümü yenilendi: araç malzemeleri, kişisel donanım ve karargâh temizliği listeleri, eksik işaretleme ve özet gönderme."
+  "kod": 11,
+  "ad": "2.5.0",
+  "url": "https://github.com/aygulmm/posta-takvimi-veri/releases/download/v2.5.0/istanbulitfaiyesitakvim-2.5.0.apk",
+  "not": "Araç malzeme listeleri bölme bölme, araç durumu, saha hesapları, uzun tatil bulucu, süre takibi ve olay günlüğü."
  },
  "duyurular": [
   {
@@ -426,19 +426,59 @@
   },
   {
    "i": "arazoz",
-   "t": "Arazöz",
+   "t": "Araç günlük kontrolü",
    "g": "a",
    "ana": 1,
    "p": "n",
-   "m": ["#Araç ve kabin", "Yakıt, AdBlue, motor yağı ve soğutma suyu", "Lastikler ve bijonlar", "Fren hava basıncı ve gösterge uyarıları", "Farlar, sinyaller, tepe lambaları ve siren", "Araç telsizi ve navigasyon", "Ruhsat, araç defteri, takoz ve reflektör", "Panjur, kapak ve basamaklar kapalı, kilitli", "#Su ve pompa", "Su tankı dolu", "Köpük tankı dolu", "Pompa çalıştırıldı, manometreler çalışıyor", "Hızlı müdahale makarası ve lansı", "Monitör", "#Hortum ve lans", "B ve C hortumlar: adet tam, kuru ve sağlam", "Ayarlı lanslar", "Köpük lansı ve melanjör", "Dağıtıcı (ayırıcı) ve redüksiyonlar", "Rakor anahtarları", "Hidrant anahtarı ve hidrant başlığı", "Emme hortumları ve süzgeç", "#Solunum", "Solunum cihazları: adet tam, tüp basınçları yeterli", "Yedek hava tüpleri dolu", "Yedek maskeler temiz", "#El aletleri ve kurtarma", "Balta, balyoz, kazma, kürek ve kanca", "Halligan ve levye", "Demir makası", "Hidrolik kesici ve ayırıcı denendi", "Motorlu testere ve kesme makinesi: yakıt, bıçak", "Taşınabilir merdivenler", "Halat, karabina ve emniyet kemerleri", "#Elektrikli ve ölçüm cihazları", "Termal kamera şarjlı", "Gaz ölçüm cihazı şarjlı, açılış testi yapıldı", "Jeneratör çalıştırıldı, yakıtı dolu", "Projektör ve uzatma kabloları", "Duman tahliye fanı", "Yalıtkan eldiven ve elektrik ekipmanı", "#Güvenlik ve ilk yardım", "KKT ve CO₂ söndürücüler: basınç ve tarih", "İlk yardım çantası ve battaniye", "Trafik konisi, ikaz bandı ve ikaz lambası", "Emici malzeme ve tehlikeli madde seti"]
+   "m": ["#Motor ve kabin", "Yakıt, AdBlue, motor yağı ve soğutma suyu", "Lastikler ve bijonlar", "Fren hava basıncı ve gösterge uyarıları", "Farlar, sinyaller, tepe lambaları ve siren", "Araç telsizi, anons sistemi ve navigasyon", "Ruhsat, araç defteri ve HGS kartı", "Kapak, panjur ve basamaklar kapalı, kilitli", "#Su ve köpük", "Su tankı dolu, kaçak yok", "Köpük tankı ve köpük bidonları dolu", "Pompa çalıştırıldı, manometreler çalışıyor", "Hızlı müdahale hortumu ve lansı", "Monitör ve kumandası", "#Solunum", "Solunum cihazları: adet tam, tüp basınçları yeterli", "Yedek tüpler dolu, maskeler temiz", "#Çalıştırılan ve şarjlı aletler", "Hidrolik kesici ve ayırıcı denendi", "Testereler: yakıt, zincir yağı, bıçak", "Jeneratör ve projektörler denendi", "Akülü aletler ve yedek bataryalar şarjlı", "Termal kamera ve gaz ölçüm cihazı şarjlı", "El fenerleri ve telsizler şarjlı", "#Kapanış", "Bölmeler düzenli, malzeme yerinde", "Kullanılan hortum kurusuyla değiştirildi", "Son görevden kalan eksikler tamamlandı"]
+  },
+  {
+   "i": "ilk",
+   "t": "İlk müdahale aracı malzemesi",
+   "g": "a",
+   "ana": 1,
+   "p": "h",
+   "m": ["#Şoför kabini", "Köpük monitörü kamerası ve çantası", "Temiz hava solunum cihazı, sırtlıklı, 3 adet", "Lazer metre", "İkaz flaması", "Kriko", "Yüzük kesme aparatı", "Yangın battaniyesi, 4 adet", "Ambu cihazı", "İp (20 m), 2 adet", "El projektörü ve araç projektörü, 2+1 adet", "Megafon (şarj edilir pil dahil)", "İlk yardım çantası", "Bijon anahtarı", "Solunum cihazı maskesi", "50 metre ip (11 mm)", "Kurtarma maskesi, 2 adet", "Doğalgaz kesme aparatı", "Lastik levyesi", "Lastik şişirme hortumu ve aparatı (9 m)", "İkaz lambası, 2 adet", "Üçgen reflektör, 2 adet", "Kurtarma kemeri", "Termal kamera, 2 adet", "Asansör anahtar takımı", "Araç cam kırma (panç) aparatı", "Emniyet kemeri kesme bıçağı", "Yüksek gerilim sigorta çıkarma aleti ve kauçuk eldiven", "Doğalgaz açma-kapama aparatı", "Kedi yakalama eldiveni", "Koçbaşı", "#Sol ön kabin", "Seyyar jeneratör", "Hidrolik el pompası", "Egzoz uzatma borusu (jeneratör için)", "C hortumu (20 m), 6 adet", "Teleskopik merdiven", "Tripod", "Kurtarma tripodu ve 2 çelik makara", "Benzin motorlu ağaç testeresi", "Ağaç kesme motoru, yedek palası ve zinciri (60 diş)", "Projektör adaptörü", "Kuyu kurtarma seti, 3 adet", "Koruma gözlüğü, 2 adet", "Benzin bidonu (5 litre) 2 gözlü", "2 litrelik yağdanlık ve zincir yağı", "Akülü vantilatör", "Elektrikli kablo makarası (50 m), 2 adet", "Araç takozu, 2 adet", "Can yeleği, 2 adet", "Işıklı reflektör", "Beton kesme şarjlı", "#Sol orta kabin", "Gaz ölçüm cihazı", "Kombi testere", "Elektrikli kırıcı-delici", "Cam kesme aparatı", "Duba, 2 adet", "Monitör kumandaları (sarı ve turuncu)", "Akülü hidrolik demir çubuk kesme aleti", "Kapı açma seti", "Grillon konumlandırıcı, 3 adet", "Şişme atel seti", "Yılan yakalama aparatları (yengeç seti)", "Ceset torbası, 3 adet", "Battaniye", "Avuç taşlama motoru", "KED yeleği", "Kırıcı-delici 18 V", "Kapı açma aleti (şarjlı) + yedek batarya ve bıçağı", "Ayırıcı-kesici", "Ayırıcı-kesici + yedek batarya, 2 adet", "#Sol arka kabin", "Toplayıcı 1B 2B", "Adaptör A-B, 2 adet", "Emiş başlığı A tipi", "Emiş kafesi A tipi", "Hortum bağlama kayışı, 4 adet", "Basınç durdurucu (hidrantlar için)", "Klepe ipi 10 m, 2 adet", "Hidrant anahtarı", "U civatası (mapa), 6 adet", "Takım çantası ve muhteviyatı", "Şarjlı matkap", "Köpük dolum pompası", "Teleskopik su/köpük monitörü", "Tam vücut kemeri", "#Araç üstü", "Alev dağıtıcı (şaplak)", "İtfaiyeci kancası, 2 adet", "Kancalı merdiven", "Kürek", "Sürgülü merdiven", "Fırça süpürge", "Elektrikli araç yangın battaniyesi", "Can simidi, 2 adet", "Merdiven 3 metrelik", "#Sağ ön kabin", "Yılan yakalama filesi", "Havalı kaldırma tüpü", "Silindir tutucu", "Yedek bıçaklar ve zincir kutusu", "Hidrolik ram ve bağlantı uçları", "Yangın söndürme cihazı (6 kg), 2 adet", "Dalgıç pompa", "B hortumu (20 m), 6 adet", "Alüminyum hortum köprüsü, 4 adet", "Tiz anahtarı", "Hidrant zincir kilidi, 2 adet", "Köpek yakalama aparatı", "Yılan yakalama aparatı", "Teleskopik kedi kuş yakalama filesi", "Hidrolik kesme ayırma seti", "Havalı kaldırma yastıkları (4 parça)", "Katlanır kürek", "Kollu testere (cam için)", "Testere", "İtfaiyeci baltası", "Halligan (holigan), 2 adet", "Kazmalı balta", "Tel makası", "Akülü aydınlatma", "Sac kesme (akülü)", "Kıl testeresi", "Çekiç (2 kg)", "İlave basamak parçası, 2 adet", "Airbag muhafazası, 1+1 adet", "Havalı kaldırma seti", "Kasık çizme", "Balık adam kıyafeti", "Levye (küçük)", "Ağaç takoz (60, 40 ve 30 cm), 3 adet", "#Sağ orta kabin", "Hasta taşıma sedyesi", "İlk yardım çantası (sağ orta kabin)", "Atlama yatağı + tüpü", "Rollcap makara, 3 adet", "Bağlama halatı (spanset halat), 4 adet", "30 metre ip (11 mm) + kuzine ip, 2+4 adet", "Solunum cihazı yedek tüpü, 3 adet", "Kaşık sedye", "Boyunluk, 2 adet", "Bez sedye", "Balyoz (büyük)", "Kapı kırma aleti (ram)", "#Sağ arka kabin", "Toplayıcı 1A, 2B", "D tipi su lansı (yedek)", "B turbo lans (yüksek basınçlı köpük sistemli), 2 adet", "C turbo lans (yüksek basınçlı köpük sistemli), 2 adet", "C turbo lans", "Kaplin anahtarı A-B-C, 2 adet", "Köpük karıştırıcı 400 litre/dk, 2 adet", "Köpük karıştırıcı 200 litre/dk, 2 adet", "Turbo lans (köpük aparatı)", "M2-S2 köpük lansı", "Emiş hortumu köpük karıştırıcı, 2 adet", "Sentetik köpük (20 kg), 3 adet", "Çekme halatı", "Adaptör B-C, 2 adet", "Ayırıcı B-CBC", "Adaptör C-D, 3 adet", "Hidrant anahtarı (yeni tip-dar ağızlı)", "#Kurtarma malzemesi sandığı", "Taşıma ipi 20 metre, 3 adet", "Kontrollü ikili makara sistemi (25 metre kuyu için)", "Tam vücut kemeri (sandık), 2 adet", "Karabina, 13 adet", "İniş aleti (ID), 2 adet", "El jumarı, 1 sol 1 sağ", "Göğüs jumarı, 3 adet", "Çiftli makara, 3 adet", "Tekli makara, 7 adet", "Üçlü makara", "Sekizli, 3 adet", "Perlon", "Fırdöndü"]
+  },
+  {
+   "i": "maksat",
+   "t": "Çok maksatlı araç malzemesi",
+   "g": "a",
+   "ana": 1,
+   "p": "h",
+   "m": ["#Şoför kabini", "HGS kartı", "Araç telsizi", "İlk yardım kutusu", "Kriko", "Kriko kolu", "Bijon anahtarı", "Reflektör, 2 adet", "Emniyet kemeri kesme aparatı", "Battaniye", "Doğalgaz açma-kapama aparatı", "Kurtarma maskesi", "#Sol ön kabin", "Sedye", "Emniyet şeridi, 2 adet", "Z2 melanjör", "Z4 melanjör", "Daldırma hortumu", "Tripod", "Kombi kesici-ayırıcı, şarjlı", "Kombi kesici-ayırıcı bıçağı", "Aydınlatma seyyar 220 volt", "Battaniye (sol ön kabin)", "İlk yardım çantası", "Projektör sehpası", "Projektör, 2 adet", "Uzatma kablosu", "Kasık çizme", "KKT 6 kg, 2 adet", "Atlama çadırı (sallamalı)", "Hidrant anahtarı", "Kurtarma ipi (30-35 metrelik), 2 adet", "Kama lansı", "Termal kamera", "Alet çantası", "Araç takozu - tahta", "Seyyar aydınlatma cihazı, akülü", "İp (kuzine)", "Kancalı merdivenle kurtarma ekipmanları çanta, 2 parça", "Teleskopik merdiven", "Çelik çekme halatı", "Hidrolik kapı açma seti, çantalı", "Yüksek gerilim sigorta çıkarma aleti ve kauçuk eldiven", "Hidrant anahtarı (yeni tip)", "Mıknatıslı ışıldak", "Halligan (holigan)", "#Sağ ön kabin", "Temiz hava solunum cihazı takımı + 1 maske, 2 adet", "Solunum cihazı yedek tüpü, 2 adet", "Balyoz", "Kazma", "Demir kesme makası, 2 adet", "Kurtarma ipi (20 metrelik)", "Tiz anahtarı", "KKT ünitesi (250 kg)", "Manivela", "Duba, 2 adet", "Kuzine ip, 5 adet", "#Sağ arka kabin", "B hortumu, 6 adet", "Sarma kolu", "5 metre çekme halatı", "#Arka kabin", "Rekor anahtarı, 3 adet", "C-D rekor, 3 adet", "B tipi rekor kapağı", "Araç üstü seyyar projektör", "Mazgal anahtarı", "Baltalı kazma", "S2 köpük lansı", "S4 köpük lansı", "M2 köpük lansı", "M4 köpük lansı", "Ala rekoru, 2 adet", "Çarık, 4 adet", "Ceset torbası", "Tahta takoz (tahkimat)", "#Araç üstü", "3 metrelik merdiven", "Kancalı merdiven (4,5 metrelik)", "12 metrelik sürgülü merdiven", "Köpük bidonu, 4 adet", "Aspiratör, hortumu, körüğü", "Hortum köprüleri, 4 adet", "Ala hortumu, 5 adet", "Şaplak", "Kanca", "Kürek", "#Sol arka kabin", "Fikrasyon", "Redüksiyon", "Ala süzgeci", "Ala sepeti", "Basınç düşürücü", "B musluklu lans, 2 adet", "C musluklu lans, 2 adet", "B turbo lans", "C turbo lans, 2 adet", "Z2 melanjör (yeni tip)", "C hortumu, 11 adet", "B-C rekor, 4 adet"]
+  },
+  {
+   "i": "mrd",
+   "t": "Merdivenli araç malzemesi",
+   "g": "a",
+   "ana": 1,
+   "p": "h",
+   "m": ["#Şoför kabini", "Lastik şişirme hortumu ve aparatı (5 m)", "İkaz lambası", "İkaz üçgeni, 4 adet", "İkaz flaması, 2 adet", "Megafon, 2 adet", "El lambası, 6 adet", "Kriko", "Bijon anahtarı", "Katlanır sedye", "Sapan (5 ton), 2 adet", "Sapan (10 ton), 2 adet", "İlk yardım çantası", "Temiz hava solunum cihazı, takım, 4 adet", "Solunum cihazı yedek tüpü, 3 adet", "Çekiç (2 kg)", "Baltalı kurtarma kemeri", "Maske", "Tel kesme makası", "Doğalgaz açma-kapama aparatı", "Kedi yakalama eldiveni", "Elektrikli ağaç kesme motoru", "Köpek kurtarma aparatı", "Kurtarma maskesi", "#Sol ön kabin", "Atlama yatağı", "Atlama yatağı hava tüpü", "Çeki halatı", "Mapa", "Sedye oturtma demiri, 2 adet", "#Sol arka kabin", "Akülü hidrolik demir kesme", "Akü yedek", "Şarj cihazı", "Yedek bıçaklar, 5 takım", "Benzin bidonu 2 bölmeli (5 litre)", "Halligan (holigan), 2 adet", "Kombi testere", "Zincir yağı, 1 şişe", "Benzinli ağaç kesme motoru", "Yedek pala (60 diş)", "Yedek zincir (60 diş)", "Sepet korumalığı", "Sepet yük taşıma", "Termal kamera", "#Sağ ön kabin", "Adaptör B-C, 3 adet", "B tipi turbo lans + köpük ucu, 2 adet", "C tipi turbo lans + köpük ucu, 2 adet", "Rekor anahtarı ABC, 2 adet", "Yer üstü hidrant anahtarı", "B tipi kauçuk hortum, 4 adet", "C tipi kauçuk hortum, 4 adet", "C numayiş hortumu, 2 adet", "#Sağ arka kabin", "KKT (6 kg), 2 adet", "Kollu testere (demir)", "Lastik levyesi", "Statik ip - 10 mm (35 metre), 2 adet", "Ayırıcı (B-CBC) fikrasyon", "Seyyar projektör, 2 adet", "Takım çantası", "2 ağızlı anahtar takımı (6-32)", "Lokma takımı (6-32)", "Yıldız anahtar takımı", "Allen anahtar takımı", "Düz pense izolasyonlu", "Şerit metre (10 m)", "Tornavida en az 5 parça", "Torx başlıklı tornavida (3 parça)", "Yan keski izolasyonlu", "Kargaburun izolasyonlu", "Kar zinciri", "Kurtarma üçgeni (bez)", "Koruma gözlüğü", "İkaz dubası, 3 adet", "İsveç oturağı", "Isı battaniyesi, 2 adet", "#Araç üstü", "Stepne", "Teleskopik seyyar projektör (sağ ön)", "Seyyar jeneratör", "Egzoz uzatma borusu (jeneratör için)", "Su köpük monitörü", "Merdiven", "Solunum tüpü sabitleme kutusu", "İtfaiyeci baltası (sepet içinde)", "Sedye (turuncu)", "Halatlı kurtarma sistemi bağlama aparatı", "Araç takozu, 2 adet", "Araç destek ayak takozları, 4 adet", "Hasta taşıma sedyesi platformu", "Sac bidon (20 litre)"]
+  },
+  {
+   "i": "ikmal7",
+   "t": "Su ikmal aracı malzemesi (7 ton)",
+   "g": "a",
+   "ana": 1,
+   "p": "h",
+   "m": ["#Şoför kabini", "Patinaj zinciri, 1 takım", "Şarjlı el feneri, 2 adet", "Kriko (12 ton)", "Kriko kaldırma kolları, 2 adet", "Araç destek takozu", "Bijon anahtarı", "Lastik şişirme hortumu", "Lastik levyesi", "Reflektör, 2 adet", "Monitör köpük lansı", "Ceset torbası, 4 adet", "Emniyet şeridi, 2 adet", "Çeki demiri", "Doğalgaz açma-kapama aparatı", "Battaniye", "Temiz hava solunum cihazı, takım, 4 adet", "Solunum cihazı yedek tüpü, 2 adet", "Cam kırma kalemi", "Telsiz", "Radyo", "Maske", "Anons sistemi", "Yangın söndürme cihazı (1 kg)", "Kesici yedek bıçak, 1 çift", "Ayırıcı uç, 1 çift", "Yedek zincir, 1 çift", "İlk yardım çantası (şoför kabini)", "İp (20 m), 3 adet", "İp (kuzine), 3 adet", "Ara kablo", "Seyyar monitör ve bağlantı aparatları", "#Sağ ön taraf", "Baltalı kazma", "Tiz anahtarı", "Levye", "S4 köpük lansı", "Kama lansı", "M2 köpük lansı", "Hidrolik el pompası", "Büyük demir makası", "Jeneratör", "Kazma", "Egzoz hortumu", "Hidrolik ram", "Hidrant anahtarı (yeni tip)", "Balyoz", "Şarjlı aspiratör", "Halligan (holigan)", "#Sağ arka taraf", "Yangın hortumu C, 7 adet", "Yangın hortumu B, 3 adet", "Hızlı müdahale hortumu ve lansı", "Nepiro manuel sarma kolu", "6 kg KKT", "Araç destek takozu, 2 adet", "#Araç arkası ve üstü", "Hidrant anahtarı, 2 adet", "Rekor anahtarı, 2 adet", "Sürgülü merdiven", "Şaplak", "Kanca", "Monitör kumandası", "İlk yardım çantası", "Kürek", "Hidrant anahtarı (yeni tip - dar ağızlı)", "Yeni tip tiz anahtarı", "D hortumu (25 m)", "Yedek lastik", "Köpük bidonu (sentetik), 3 adet", "Aspiratör (kırmızı), körüğü ve bağlantı sacı", "Duman köpük aspiratörü - turbex (sarı)", "#Sol ön taraf", "Yangın söndürme cihazı (6 kg)", "Ala hortumu, 5 adet", "Hidrolik ayırıcı-kesici (benzinli)", "Takoz", "Duba, 4 adet", "Hortum köprüsü, 6 adet", "Ağaç kesme motoru ve yedek zinciri", "Hidrolik hortum (kısa)", "Turbex muşambası ve kelepçeleri", "Benzin bidonu", "#Sol arka taraf", "Turbo lans C tipi, 2 adet", "Melanjör Z4", "Melanjör daldırma hortumu, 2 adet", "Adaptör (B-C), 2 adet", "Yangın hortumu B, 5 adet", "Yangın hortumu C, 5 adet", "Ala hortum süzgeci", "Emiş başlığı", "Fikrasyon", "S2 köpük lansı", "Z2 melanjör", "Perde lansı", "Çarık, 4 adet", "Turbo lans (B)", "C-D adaptör, 2 adet"]
+  },
+  {
+   "i": "ikmal14",
+   "t": "Su ikmal aracı malzemesi (14 ton)",
+   "g": "a",
+   "ana": 1,
+   "p": "h",
+   "m": ["#Şoför kabini", "Telsiz", "HGS kartı", "C hortumu", "Temiz hava solunum cihazı, takım", "Reflektör", "Anons sistemi", "Bijon anahtarı", "#Sol orta taraf", "Fikrasyon", "C tipi turbo lans", "B tipi turbo lans", "Çarık, 2 adet", "Hidrant anahtarı", "Rekor anahtarı, 2 adet", "B hortumu, 3 adet", "#Araç üstü", "Tiz anahtarı", "Kürek", "Manivela", "Kazma", "Kanca, 2 adet", "Demir kesme makası", "Şaplak"]
   },
   {
    "i": "merdiven",
-   "t": "Merdivenli araç",
+   "t": "Merdiven günlük kontrolü",
    "g": "a",
    "ana": 0,
    "p": "n",
-   "m": ["#Araç ve kabin", "Yakıt, AdBlue, motor yağı ve soğutma suyu", "Lastikler ve bijonlar", "Fren hava basıncı ve gösterge uyarıları", "Farlar, sinyaller, tepe lambaları ve siren", "Araç telsizi", "#Merdiven ve sepet", "Hidrolik yağ seviyesi, kaçak yok", "Denge ayakları ve takozları", "Merdiven açma, kapama ve dönüş denendi", "Sepet, sepet kapısı ve emniyet kancaları", "Acil durdurma ve acil indirme düzeni", "Sepet ve kumanda arasında konuşma", "Sepet monitörü ve su hattı", "Merdiven kilitleri ve park konumu", "#Malzeme", "Emniyet kemerleri ve lanyardlar", "Kurtarma sedyesi ve sepet bağlantısı", "Solunum cihazları: tüp basınçları yeterli", "Hortum, lans ve rakor anahtarları", "Projektör ve aydınlatma", "İkaz bandı ve trafik konisi"]
+   "m": ["#Araç ve kabin", "Yakıt, AdBlue, motor yağı ve soğutma suyu", "Lastikler ve bijonlar", "Fren hava basıncı ve gösterge uyarıları", "Farlar, sinyaller, tepe lambaları ve siren", "Araç telsizi", "#Merdiven ve sepet", "Hidrolik yağ seviyesi, kaçak yok", "Denge ayakları ve takozları", "Merdiven açma, kapama ve dönüş denendi", "Sepet, sepet kapısı ve emniyet kancaları", "Acil durdurma ve acil indirme düzeni", "Sepet ve kumanda arasında konuşma", "Sepet monitörü ve su hattı", "Merdiven kilitleri ve park konumu"]
   },
   {
    "i": "kurtarma",
@@ -447,14 +487,6 @@
    "ana": 0,
    "p": "n",
    "m": ["#Araç ve kabin", "Yakıt, AdBlue, motor yağı ve soğutma suyu", "Lastikler ve bijonlar", "Farlar, sinyaller, tepe lambaları ve siren", "Araç telsizi", "Vinç ve halatı", "#Kesme ve ayırma", "Hidrolik güç ünitesi: yakıt ve yağ", "Kesici, ayırıcı ve silindir denendi", "Akülü set ve yedek bataryalar dolu", "Spiral, testere ve yedek bıçaklar", "Cam kesme ve kırma aletleri", "Hava yastığı koruma örtüsü", "#Kaldırma ve destekleme", "Kaldırma yastıkları, kumanda ve regülatör", "Takoz ve destek seti", "Kriko, caraskal ve sapanlar", "#Yüksekte ve kuyuda kurtarma", "Halatlar: kesik, aşınma yok", "Kemer, karabina, makara ve iniş aletleri", "Tripod", "Gaz ölçüm cihazı şarjlı, açılış testi yapıldı", "Havalandırma fanı", "#Diğer", "Jeneratör ve projektörler", "Sedye, sırt tahtası ve boyunluklar", "İlk yardım çantası", "Asansör anahtarları", "Hayvan kurtarma malzemesi", "Can yeleği ve can simidi"]
-  },
-  {
-   "i": "tanker",
-   "t": "Su tankeri",
-   "g": "a",
-   "ana": 0,
-   "p": "n",
-   "m": ["Yakıt, AdBlue, motor yağı ve soğutma suyu", "Lastikler ve bijonlar", "Fren hava basıncı ve gösterge uyarıları", "Farlar, sinyaller, tepe lambaları ve siren", "Araç telsizi", "Su tankı dolu, kaçak yok", "Pompa çalıştırıldı, manometre çalışıyor", "Vanalar ve dolum ağızları", "Hortumlar, rakorlar ve rakor anahtarları", "Hidrant anahtarı ve hidrant başlığı", "Emme hortumu ve süzgeç", "Söndürücü, takoz ve reflektör"]
   },
   {
    "i": "ambulans",
