@@ -1,15 +1,15 @@
 {
  "organizasyon": {
-  "hata": 3
+  "hata": 4
  },
  "istasyonlar": {
-  "hata": 3
+  "hata": 4
  },
  "misyon": {
-  "hata": 3
+  "hata": 4
  },
  "vizyon": {
-  "hata": 3
+  "hata": 4
  },
- "_kontrol": "2026-12-31"
+ "_kontrol": "2027-01-01"
 }
